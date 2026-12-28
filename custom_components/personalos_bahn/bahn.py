@@ -124,7 +124,7 @@ def transitous(ziel, jetzt):
     """Züge, die vor ziel ankommen. Ohne ziel die nächsten. Leer, solange keine Kontaktadresse eingetragen ist."""
     if not ANGABEN["kontakt"]:
         return {}
-    frage = {"fromPlace": ANGABEN["von_ort"], "toPlace": ANGABEN["nach_ort"], "numItineraries": 6, "maxTransfers": 0,
+    frage = {"fromPlace": ANGABEN["von_ort"], "toPlace": ANGABEN["nach_ort"], "numItineraries": 6,
              "time": (ziel or jetzt.replace(second=0, microsecond=0)).astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
              "arriveBy": "true" if ziel else "false"}
     dauer = 120 if (ziel or jetzt).date() == jetzt.date() else 3600
