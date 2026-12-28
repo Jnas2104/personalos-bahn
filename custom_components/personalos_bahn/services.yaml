@@ -1,0 +1,11 @@
+zuege:
+  name: Passender Zug
+  description: >-
+    Züge auf dem eingetragenen Weg mit Verspätung, dazu der passende Zug zum Termin und die Uhrzeit zum Losfahren.
+    Verspätungen gibt es nur für die nächsten etwa drei Stunden. Fahrplandaten: transitous.org/sources
+  fields:
+    tag:
+      name: Tag
+      description: Datum, ohne Angabe heute.
+      selector:
+        date:

@@ -1,0 +1,8 @@
+{
+ "kontakt": "https://github.com/DEIN-NAME/DEIN-REPO",
+ "von": "Mainz Hbf", "von_ort": "50.0012,8.2588",
+ "nach": "Wiesbaden Hbf", "nach_ort": "50.0707,8.2434", "nach_kurz": "Wiesbaden",
+ "uni": {"2": "10:00"}, "erster_tag": "2027-01-01",
+ "weg_bahnhof": 10, "weg_ziel": 10,
+ "takt": []
+}
